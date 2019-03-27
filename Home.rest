@@ -1,2 +1,3 @@
 See the documentation_.
+
 .. _documentation: https://auto-fox.readthedocs.io/en/latest/
